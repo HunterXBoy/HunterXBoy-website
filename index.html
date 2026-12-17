@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal portfolio showcasing projects, skills and learning.">
+  <title>HunterXBoy — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro-screen" aria-hidden="true"><span class="type">HunterXBoy.</span></div>
+  <div class="progress" id="progress"></div>
+  <header class="header">
+    <a class="logo" href="#home">H<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span> STUDENT • AI DEVELOPER • GAMER</p>
+        <p class="intro">Hello, I'm</p>
+        <h1>HunterXBoy<span class="purple">.</span></h1>
+        <h2>I build <span class="gradient">websites &amp; software with AI.</span></h2>
+        <p class="muted lead">I'm a student from Punjab who started my web and software developer journey with AI. This is where I share my work and progress.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#about">About me</a></div>
+        <p class="location">✦ Based in Punjab, India · Always learning</p>
+      </div>
+      <div class="hero-art" aria-label="Decorative abstract portfolio artwork">
+        <div class="glow glow-a"></div><div class="glow glow-b"></div>
+        <div class="orbit"></div><div class="art-card">
+          <div class="art-top"><span>●</span><span>●</span><span>●</span><small>MY CREATIVE SPACE</small></div>
+          <div class="art-letter">H<span>.</span></div>
+          <div class="art-bottom">IDEAS → PROJECTS <b>✳</b></div>
+        </div>
+        <span class="float-tag tag-a">✦ CURIOUS MIND</span><span class="float-tag tag-b">⌘ BUILDER</span>
+      </div>
+    </section>
+
+    <section class="quick-stats wrap">
+      <div><strong>01+</strong><span>Projects started</span></div>
+      <div><strong>05+</strong><span>Things I do</span></div>
+      <div><strong>∞</strong><span>Ideas to create</span></div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <p class="eyebrow">01 / ABOUT ME</p>
+      <h2 class="section-title">A little about <span class="gradient">me.</span></h2>
+      <div class="about-grid">
+        <div class="about-card"><span class="big-icon">✳</span><h3>Curious by nature.<br>Creative by choice.</h3><p>I learn by building, using AI to turn ideas into real websites and software.</p></div>
+        <div class="about-copy"><p class="large">I'm HunterXBoy, a student from Punjab. I started my web and software developer journey with AI.</p><p class="muted">I don't do thumbnail editing, but I love cooking, gaming, and running my Minecraft and Discord communities.</p><div class="tags"><span>Technology</span><span>Design</span><span>Web</span><span>Learning</span></div></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <p class="eyebrow">02 / MY TOOLKIT</p>
+      <h2 class="section-title">Skills I'm <span class="gradient">building.</span></h2>
+      <div class="skills-grid">
+        <div class="skill"><i>⌘</i><div><h3>Web &amp; software dev</h3><p>Building with AI</p></div><small>LEARNING</small></div>
+        <div class="skill"><i>▣</i><div><h3>Minecraft server</h3><p>Setup · Management</p></div><small>EXPERIENCED</small></div>
+        <div class="skill"><i>◈</i><div><h3>Discord management</h3><p>Eldoria Empire community</p></div><small>EXPERIENCED</small></div>
+        <div class="skill"><i>✳</i><div><h3>Gaming &amp; cooking</h3><p>My hobbies</p></div><small>PASSION</small></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-head"><div><p class="eyebrow">03 / SELECTED WORK</p><h2 class="section-title">Things I've <span class="gradient">made.</span></h2></div><p class="muted section-note">A few things I've built and run.</p></div>
+      <div class="filters" id="filters"><button class="active" data-filter="all">All</button><button data-filter="web">Web</button><button data-filter="other">Other</button></div>
+      <div class="projects">
+        <article class="project" data-category="web"><div class="project-art purple-art"><small>PROJECT 01</small><b>THIS<br>PORTFOLIO</b><span>↗</span></div><div class="project-meta"><div><h3>HunterXBoy Portfolio</h3><p>My personal website, built with AI.</p></div><small>WEB</small></div><a href="https://github.com/HunterXBoy" class="project-link" target="_blank" rel="noopener">View on GitHub ↗</a></article>
+        <article class="project" data-category="other"><div class="project-art blue-art"><small>PROJECT 02</small><b>ELDORIA<br>EMPIRE</b><span>✳</span></div><div class="project-meta"><div><h3>Eldoria Empire</h3><p>My Discord and Minecraft community.</p></div><small>OTHER</small></div><a href="https://discord.gg/kJ35vyJPv" class="project-link" target="_blank" rel="noopener">Join the server ↗</a></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <p class="eyebrow">04 / GET IN TOUCH</p>
+        <h2>Have an idea?<br><span class="gradient">Let's connect.</span></h2>
+        <p class="muted">Find me on Instagram or join my Discord server.</p>
+        <a class="btn primary" href="https://discord.gg/kJ35vyJPv" target="_blank" rel="noopener">Join Eldoria Empire ↗</a>
+        <div class="socials"><a href="https://github.com/HunterXBoy" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.instagram.com/hunterxboy914" target="_blank" rel="noopener">Instagram ↗</a><a href="https://discord.gg/kJ35vyJPv" target="_blank" rel="noopener">Discord ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap"><a class="logo" href="#home">H<span>.</span></a><span>Made with curiosity · © <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
